@@ -21,6 +21,7 @@ Work through the notebooks in order; each one builds on the previous.
 | [**1 - Bias-Variance Trade-Off**](1_bias_variance_tradeoff.ipynb) | Train/test splits, polynomial features, and the bias-variance trade-off. |
 | [**2 - Regularization**](2_regularization.ipynb) | Interaction features plus Ridge and Lasso regression to curb overfitting. |
 | [**3 - Detecting Outliers**](3_detecting_outliers.ipynb) | Spotting outliers and measuring how removing them affects model performance. |
+| [**4 - Practice Exercises**](4_practice_exercises.ipynb) | Hands-on exercises covering all three topics, plus an open-ended modelling challenge. |
 
 ### Additional Folders and Files
 
